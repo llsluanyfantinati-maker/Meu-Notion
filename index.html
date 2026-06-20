@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Acesso Restrito</title>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f4f4f9; margin: 0; }
+        .login-card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-align: center; }
+        input[type="password"] { width: 80%; padding: 10px; margin: 15px 0; border: 1px solid #ccc; border-radius: 4px; }
+        button { background: #238636; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <h2>🔒 Página Protegida</h2>
+        <p>Insira a senha para acessar o Notion:</p>
+        <input type="password" id="password" placeholder="Digite a senha...">
+        <br>
+        <button onclick="checkPassword()">Entrar</button>
+    </div>
+
+    <script>
+        function checkPassword() {
+            const input = document.getElementById('password').value;
+            // ALTERE A SENHA E O LINK DO NOTION NAS DUAS LINHAS ABAIXO:
+            const senhaCorreta = "Padmé_Amidala"; 
+            const linkNotion = "https://app.notion.com/p/Di-rio-183e6df391e480e39fced4d72007e4eb?source=copy_link";
+
+            if (input === senhaCorreta) { window.location.href = linkNotion; } 
+            else { alert("Senha incorreta!"); }
+        }
+    </script>
+</body>
+</html>
